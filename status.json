@@ -1,8 +1,8 @@
 {
   "version": "0.3.10",
-  "state": "building",
-  "text": "construction de l'APK (le plus long : ~15 min)",
+  "state": "failed",
+  "text": "échec du build, journal dans l'onglet Actions de GitHub",
   "apk": "",
   "run": "47193921188",
-  "at": 1796328981000
+  "at": 1796330467000
 }
