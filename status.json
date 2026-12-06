@@ -1,8 +1,8 @@
 {
-  "version": "0.3.10",
-  "state": "failed",
-  "text": "échec du build, journal dans l'onglet Actions de GitHub",
+  "version": "0.3.11",
+  "state": "building",
+  "text": "préparation des outils",
   "apk": "",
-  "run": "47193921188",
-  "at": 1796330467000
+  "run": "47680620729",
+  "at": 1796578883000
 }
